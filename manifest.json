@@ -1,0 +1,244 @@
+{
+  "name": "包子漫畫",
+  "uuid": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+  "iconUrl": "https://static-tw.baozimh.com/static/bzmh/img/favicon.ico",
+  "describe": "包子漫畫（baozimh.com）免費漫畫：國漫、韓漫、日漫、歐美，支援最新上架、地區／類型／狀態篩選、搜尋、詳情、章節閱讀與下載。無需登入，可切換鏡像域名。",
+  "version": "0.1.2",
+  "updateUrl": "https://api.github.com/repos/Rico957/Breeze-plugin-baozimh-rico/releases/latest",
+  "haveHome": true,
+  "home": "https://www.baozimh.com",
+  "function": [
+    {
+      "id": "new",
+      "title": "最新上架",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "最新上架",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "new"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "new"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "all",
+      "title": "全部漫畫",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "全部漫畫",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "all"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "all"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "region-cn",
+      "title": "國漫",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "國漫",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "cn"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "cn"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "region-kr",
+      "title": "韓漫",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "韓漫",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "kr"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "kr"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "region-jp",
+      "title": "日漫",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "日漫",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "jp"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "jp"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "region-en",
+      "title": "歐美",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "歐美",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "en"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "en"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "state-serial",
+      "title": "連載中",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "連載中",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "serial"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "serial"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "state-pub",
+      "title": "已完結",
+      "action": {
+        "type": "openComicList",
+        "payload": {
+          "scene": {
+            "title": "已完結",
+            "source": "2ea9c928-4965-4b95-a896-97ea9dc48afe",
+            "body": {
+              "type": "pluginPagedComicList",
+              "request": {
+                "fnPath": "getListData",
+                "core": {},
+                "extern": {
+                  "source": "pub"
+                }
+              }
+            },
+            "filter": {
+              "fnPath": "getListFilterBundle",
+              "extern": {
+                "source": "pub"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
